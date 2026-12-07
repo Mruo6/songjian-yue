@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://Mruo6.github.io/songjian-yue/sitemap.xml

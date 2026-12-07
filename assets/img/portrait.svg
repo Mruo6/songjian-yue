@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" role="img" aria-label="斋主沈砚的写意小像">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#f6efdf"/>
+      <stop offset="0.6" stop-color="#e9ddc7"/>
+      <stop offset="1" stop-color="#d6c5a8"/>
+    </linearGradient>
+    <linearGradient id="mt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#687465" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#687465" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="mt2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d493e" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#3d493e" stop-opacity="0.3"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f8f0da"/>
+      <stop offset="0.7" stop-color="#efe1c2"/>
+      <stop offset="1" stop-color="#e6d3ad"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d9b57c" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#d9b57c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="blur2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+
+  <rect width="700" height="900" fill="url(#paper)"/>
+  <circle cx="430" cy="300" r="250" fill="url(#glow)"/>
+  <circle cx="430" cy="300" r="176" fill="url(#moon)" opacity="0.92"/>
+  <circle cx="430" cy="300" r="176" fill="none" stroke="#b49b72" stroke-width="1" opacity="0.35"/>
+
+  <path d="M0 520 C86 486 160 500 238 468 C306 440 356 408 420 424 C486 441 520 480 590 474 C636 470 670 452 700 458 L700 900 L0 900 Z" fill="url(#mt)"/>
+  <path d="M0 610 C100 574 180 592 270 556 C344 526 398 500 462 514 C530 529 570 562 640 558 C666 556 686 548 700 550 L700 900 L0 900 Z" fill="url(#mt2)"/>
+
+  <ellipse cx="350" cy="570" rx="280" ry="34" fill="#f3ead8" opacity="0.55" filter="url(#blur)"/>
+
+  <g stroke="#2d362d" fill="none" stroke-linecap="round" opacity="0.88">
+    <path d="M0 240 C58 226 102 236 146 214 C190 192 222 190 262 196" stroke-width="3"/>
+    <path d="M96 224 C110 200 128 188 148 180" stroke-width="3.4"/>
+    <path d="M172 202 C186 180 204 168 224 162" stroke-width="3"/>
+    <path d="M132 190 C124 166 122 148 128 130" stroke-width="2.6"/>
+    <g stroke-width="1.5" opacity="0.8">
+      <path d="M112 168 l-20 -10 M112 168 l-18 8 M112 168 l-2 -22 M112 168 l12 -18 M112 168 l20 -8"/>
+      <path d="M158 154 l-19 -10 M158 154 l-17 8 M158 154 l-1 -21 M158 154 l11 -18 M158 154 l20 -7"/>
+      <path d="M208 142 l-18 -9 M208 142 l-16 8 M208 142 l0 -20 M208 142 l10 -17 M208 142 l19 -6"/>
+      <path d="M128 130 l-13 -11 M128 130 l-11 6 M128 130 l2 -17 M128 130 l12 -12 M128 130 l15 2"/>
+    </g>
+  </g>
+
+  <g opacity="0.65">
+    <path d="M76 618 q34 -10 68 0 l-8 12 q-26 -7 -52 0 Z" fill="#2e362e"/>
+    <path d="M92 618 l8 -6 l8 6 M112 618 l8 -6 l8 6" stroke="#2e362e" stroke-width="2" fill="none"/>
+  </g>
+
+  <g transform="translate(350 620)">
+    <ellipse cx="0" cy="126" rx="150" ry="20" fill="#3a3428" opacity="0.2" filter="url(#blur2)"/>
+
+    <path d="M-118 126 C-130 80 -106 58 -68 62 L-26 70 L-10 48 L18 50 L32 70 L82 58 C120 54 136 82 126 126 Z" fill="#333b33" opacity="0.9"/>
+    <path d="M-68 66 C-48 54 -22 52 2 56 C22 60 34 72 30 84 L-56 88 Z" fill="#485246" opacity="0.85"/>
+
+    <path d="M-6 8 C-26 14 -34 34 -28 52 C-22 70 -4 78 10 74 C26 70 36 52 30 32 C25 16 12 4 -6 8 Z" fill="#d8c3a2"/>
+    <path d="M-30 34 C-30 14 -14 0 6 0 C24 0 38 14 38 34 C38 44 34 52 28 56 C30 38 20 22 4 22 C-10 22 -20 34 -18 56 C-26 50 -30 42 -30 34 Z" fill="#2f352f"/>
+    <path d="M-26 24 C-18 10 -2 2 12 4" fill="none" stroke="#252b25" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-2 50 q10 6 20 0" fill="none" stroke="#9c6a55" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M-10 38 q5 -3 10 0" fill="none" stroke="#4a3b2f" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M12 38 q5 -3 10 0" fill="none" stroke="#4a3b2f" stroke-width="1.2" stroke-linecap="round"/>
+
+    <path d="M-28 78 C-56 90 -76 116 -82 146 L66 146 C62 116 44 90 18 80 Z" fill="#465144"/>
+    <path d="M-14 76 L2 106 L18 76" fill="none" stroke="#c9b491" stroke-width="2"/>
+    <path d="M-70 142 L62 142" stroke="#2e362e" stroke-width="2"/>
+
+    <path d="M-96 150 C-54 138 54 138 96 150 L104 168 C54 156 -54 156 -104 168 Z" fill="#7d6a4c" opacity="0.75"/>
+    <path d="M-112 166 C-60 154 60 154 112 166" stroke="#5f513b" stroke-width="2" fill="none" opacity="0.6"/>
+  </g>
+
+  <g transform="translate(78 690)" opacity="0.9">
+    <rect x="0" y="0" width="126" height="16" rx="2" fill="#d9c9a8"/>
+    <rect x="0" y="0" width="126" height="4" fill="#efe3c9"/>
+    <g stroke="#71624c" fill="none" stroke-width="1" opacity="0.5">
+      <path d="M14 9 L110 9"/>
+      <path d="M18 12 L86 12"/>
+    </g>
+  </g>
+
+  <g transform="translate(510 700) rotate(4)" opacity="0.85">
+    <rect x="0" y="0" width="94" height="8" rx="4" fill="#8e7049"/>
+    <rect x="4" y="14" width="86" height="7" rx="3.5" fill="#7a5c3b"/>
+    <rect x="8" y="27" width="78" height="6" rx="3" fill="#a78859"/>
+  </g>
+
+  <g fill="none" stroke="#6a7564" opacity="0.55" stroke-width="1.5" stroke-linecap="round">
+    <path d="M540 226 q8 -10 18 0 q10 -10 20 0"/>
+    <path d="M590 200 q6 -8 14 0 q8 -8 16 0"/>
+  </g>
+
+  <g transform="translate(552 770) rotate(-3)">
+    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#9c3b2e" stroke-width="1.8"/>
+    <rect x="5" y="5" width="42" height="42" fill="none" stroke="#9c3b2e" stroke-width="1"/>
+    <text x="26" y="34" font-family="KaiTi, STKaiti, serif" font-size="24" fill="#9c3b2e" text-anchor="middle">砚</text>
+  </g>
+
+  <g transform="translate(48 64)">
+    <text x="0" y="0" font-family="KaiTi, STKaiti, serif" font-size="17" fill="#5a5548" opacity="0.75" transform="rotate(90)">松</text>
+    <text x="0" y="30" font-family="KaiTi, STKaiti, serif" font-size="17" fill="#5a5548" opacity="0.75" transform="rotate(90)">间</text>
+    <text x="0" y="60" font-family="KaiTi, STKaiti, serif" font-size="17" fill="#5a5548" opacity="0.75" transform="rotate(90)">月</text>
+  </g>
+
+  <rect width="700" height="900" filter="url(#grain)" opacity="0.16" style="mix-blend-mode:multiply"/>
+</svg>

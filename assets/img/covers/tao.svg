@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="与陶渊明对坐">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#f2ecdc"/>
+      <stop offset="0.6" stop-color="#e7ddc8"/>
+      <stop offset="1" stop-color="#d8cbb1"/>
+    </linearGradient>
+    <linearGradient id="scroll" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf6e9"/>
+      <stop offset="1" stop-color="#eee4cf"/>
+    </linearGradient>
+    <linearGradient id="bamboo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4e604d"/>
+      <stop offset="0.5" stop-color="#76866c"/>
+      <stop offset="1" stop-color="#3d4d3d"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#paper)"/>
+
+  <g opacity="0.18" stroke="#69745f" fill="none">
+    <path d="M0 170 C150 132 260 160 390 128 C520 96 660 118 900 70" stroke-width="34" filter="url(#blur)"/>
+    <path d="M0 230 C180 200 300 220 440 194 C600 164 740 184 900 150" stroke-width="14" filter="url(#blur)"/>
+  </g>
+
+  <g transform="translate(570 0)" opacity="0.9">
+    <g stroke="url(#bamboo)" fill="none" stroke-linecap="round">
+      <path d="M92 0 C88 120 96 220 88 340 C84 430 90 520 84 600" stroke-width="11"/>
+      <path d="M92 0 C88 120 96 220 88 340" stroke="#93a184" stroke-width="2.2" opacity="0.55"/>
+      <path d="M208 0 C202 130 212 230 202 360 C196 460 202 540 196 600" stroke-width="8"/>
+      <path d="M208 0 C202 130 212 230 202 360" stroke="#93a184" stroke-width="1.8" opacity="0.5"/>
+      <path d="M286 26 C280 120 288 200 280 290" stroke-width="5.5"/>
+    </g>
+    <g stroke="#4e604d" stroke-width="2" fill="none" opacity="0.7">
+      <path d="M88 136 L112 132 M88 136 L64 130"/>
+      <path d="M202 184 L228 180 M202 184 L178 178"/>
+      <path d="M88 288 L112 284 M88 288 L64 282"/>
+      <path d="M202 320 L228 316 M202 320 L178 314"/>
+    </g>
+    <g fill="#4e604d" opacity="0.82">
+      <path d="M96 108 C132 76 176 66 208 68 C178 80 146 100 118 130 C110 124 102 116 96 108 Z"/>
+      <path d="M92 152 C58 128 26 122 0 126 C28 136 54 152 78 174 C84 166 88 160 92 152 Z"/>
+      <path d="M208 150 C244 122 286 114 320 118 C288 130 256 148 228 174 C220 166 214 158 208 150 Z"/>
+      <path d="M206 226 C172 202 138 196 106 200 C136 210 164 224 190 246 C196 240 202 234 206 226 Z"/>
+      <path d="M84 354 C118 326 158 318 190 322 C160 334 130 352 104 376 C96 368 90 362 84 354 Z"/>
+      <path d="M284 80 C310 54 340 46 366 50 C342 60 318 74 298 94 C292 90 288 86 284 80 Z"/>
+      <path d="M282 118 C256 96 228 90 204 94 C228 102 250 114 270 132 C274 128 280 122 282 118 Z"/>
+    </g>
+  </g>
+
+  <g transform="translate(142 336) rotate(-3)">
+    <rect x="0" y="0" width="424" height="214" fill="#d8cbb1" opacity="0.45" filter="url(#blur)"/>
+    <path d="M-18 0 L424 0 L424 214 L-18 214 Z" fill="url(#scroll)" stroke="#b7a88e" stroke-width="1.2"/>
+    <path d="M-18 0 L-4 0 L-4 214 L-18 214 Z" fill="#b7a88e"/>
+    <path d="M-18 0 L424 0" stroke="#cbbda4" stroke-width="3"/>
+    <path d="M-18 214 L424 214" stroke="#cbbda4" stroke-width="3"/>
+    <g stroke="#5e5a4d" fill="none" opacity="0.5">
+      <path d="M38 52 L388 52" stroke-width="1"/>
+      <path d="M38 84 L360 84"/><path d="M38 108 L386 108"/><path d="M38 132 L330 132"/>
+      <path d="M38 156 L378 156"/><path d="M38 180 L300 180"/>
+    </g>
+    <g font-family="KaiTi, STKaiti, serif" fill="#3f4438" font-size="25">
+      <text x="330" y="62">归</text>
+      <text x="330" y="94">去</text>
+      <text x="330" y="126">来</text>
+      <text x="330" y="158">兮</text>
+    </g>
+    <circle cx="384" cy="190" r="12" fill="none" stroke="#9c3b2e" stroke-width="1.2" opacity="0.8"/>
+    <text x="384" y="196" font-family="KaiTi, STKaiti, serif" font-size="13" fill="#9c3b2e" text-anchor="middle">陶</text>
+  </g>
+
+  <g transform="translate(130 470)" opacity="0.9">
+    <path d="M0 0 C-10 -18 14 -26 24 -10 C36 -26 58 -18 50 0 C68 2 64 22 48 22 L4 22 C-14 22 -18 4 0 0 Z" fill="#d9c07a" opacity="0.85"/>
+    <circle cx="22" cy="6" r="8" fill="#a8783e" opacity="0.65"/>
+    <g stroke="#7f8b62" stroke-width="2" fill="none">
+      <path d="M24 22 C22 44 18 62 10 82"/>
+      <path d="M30 22 C32 44 36 60 44 78"/>
+    </g>
+    <path d="M4 50 C-6 42 -18 44 -24 52 C-12 56 -2 58 4 50 Z" fill="#6f7f5d"/>
+  </g>
+
+  <g transform="translate(700 462)">
+    <ellipse cx="0" cy="32" rx="54" ry="10" fill="#6b5d45" opacity="0.18"/>
+    <path d="M-34 0 L34 0 L26 34 L-26 34 Z" fill="#b8a57f"/>
+    <path d="M-34 0 L34 0 L30 8 L-30 8 Z" fill="#8f7a58"/>
+    <ellipse cx="0" cy="0" rx="34" ry="8" fill="#d9c9a6"/>
+    <ellipse cx="0" cy="0" rx="26" ry="5" fill="#6b5a3e" opacity="0.55"/>
+    <path d="M34 6 C48 10 50 20 42 26" fill="none" stroke="#b8a57f" stroke-width="4"/>
+  </g>
+
+  <g stroke="#7e8771" fill="none" opacity="0.4" stroke-width="1.2">
+    <path d="M80 94 q40 -18 80 0 q40 18 80 0"/>
+    <path d="M260 126 q30 -14 60 0 q30 14 60 0"/>
+  </g>
+
+  <rect width="900" height="600" filter="url(#grain)" opacity="0.15" style="mix-blend-mode:multiply"/>
+
+  <g transform="translate(816 82) rotate(-2.5)">
+    <rect x="0" y="0" width="42" height="42" fill="none" stroke="#9c3b2e" stroke-width="1.6"/>
+    <rect x="4.5" y="4.5" width="33" height="33" fill="none" stroke="#9c3b2e" stroke-width="1"/>
+    <text x="21" y="29" font-family="KaiTi, STKaiti, serif" font-size="22" fill="#9c3b2e" text-anchor="middle">隐</text>
+  </g>
+</svg>

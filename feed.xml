@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>松间月</title>
+    <link>https://Mruo6.github.io/songjian-yue/index.html</link>
+    <description>松间月，沈砚的个人博客。写山居、读书、食事与四时，也写一个普通人不肯丢掉的那一点慢。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>2026-12-07T08:00:00+08:00</lastBuildDate>
+    <atom:link href="https://Mruo6.github.io/songjian-yue/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>山中何所有</title>
+      <link>https://Mruo6.github.io/songjian-yue/posts/shan-zhong-he-suo-you.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/songjian-yue/posts/shan-zhong-he-suo-you.html</guid>
+      <pubDate>2026-11-18T08:00:00+08:00</pubDate>
+      <category>散文</category>
+      <description>在山里住到第三日，才想起手机早已没电。没有信号的日子，时间不是变慢了，而是重新有了重量。</description>
+    </item>
+    <item>
+      <title>听雨</title>
+      <link>https://Mruo6.github.io/songjian-yue/posts/ting-yu.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/songjian-yue/posts/ting-yu.html</guid>
+      <pubDate>2026-10-26T08:00:00+08:00</pubDate>
+      <category>随笔</category>
+      <description>雨落在瓦上，像谁在翻一本旧书。一页一页，不急，也不停。</description>
+    </item>
+    <item>
+      <title>一碗白粥</title>
+      <link>https://Mruo6.github.io/songjian-yue/posts/yi-wan-bai-zhou.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/songjian-yue/posts/yi-wan-bai-zhou.html</guid>
+      <pubDate>2026-09-30T08:00:00+08:00</pubDate>
+      <category>食事</category>
+      <description>人间至味，往往清淡。一碗白粥，一碟酱菜，是母亲留给我的、最朴素的底气。</description>
+    </item>
+    <item>
+      <title>秋分帖</title>
+      <link>https://Mruo6.github.io/songjian-yue/posts/qiu-fen-tie.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/songjian-yue/posts/qiu-fen-tie.html</guid>
+      <pubDate>2026-09-23T08:00:00+08:00</pubDate>
+      <category>诗稿</category>
+      <description>昼夜平分，寒暑相推。把这一年里最安静的几个瞬间，写成四首短句。</description>
+    </item>
+    <item>
+      <title>与陶渊明对坐</title>
+      <link>https://Mruo6.github.io/songjian-yue/posts/yu-tao-yuanming-dui-zuo.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/songjian-yue/posts/yu-tao-yuanming-dui-zuo.html</guid>
+      <pubDate>2026-08-21T08:00:00+08:00</pubDate>
+      <category>读书</category>
+      <description>读《归去来兮辞》，像推开一扇柴门。门里没有答案，只有一个慢下来的人。</description>
+    </item>
+    <item>
+      <title>旧书摊记</title>
+      <link>https://Mruo6.github.io/songjian-yue/posts/jiu-shu-tan-ji.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/songjian-yue/posts/jiu-shu-tan-ji.html</guid>
+      <pubDate>2026-07-12T08:00:00+08:00</pubDate>
+      <category>札记</category>
+      <description>在旧书摊前，时间会慢下来。你永远不知道，下一本翻开的书里，夹着谁的一生。</description>
+    </item>
+  </channel>
+</rss>

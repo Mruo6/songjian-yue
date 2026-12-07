@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="秋分帖">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4ead6"/>
+      <stop offset="0.48" stop-color="#edd9ba"/>
+      <stop offset="1" stop-color="#dcc19a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c56b46" stop-opacity="0.65"/>
+      <stop offset="0.5" stop-color="#cf8d5f" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#cf8d5f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f6d57" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6f6d57" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6a0" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#e7dcc5" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="blur2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#sky)"/>
+  <circle cx="654" cy="226" r="150" fill="url(#sun)"/>
+  <circle cx="654" cy="226" r="68" fill="#c06a45" opacity="0.58"/>
+  <circle cx="654" cy="226" r="69" fill="none" stroke="#a85a3b" stroke-width="1" opacity="0.3"/>
+
+  <g opacity="0.28" stroke="#7b735f" fill="none">
+    <path d="M0 236 C160 208 280 224 400 204 C540 180 680 194 900 160" stroke-width="26" filter="url(#blur)"/>
+    <path d="M0 280 C170 258 300 270 430 252 C580 230 730 240 900 214" stroke-width="10" filter="url(#blur)"/>
+  </g>
+
+  <path d="M0 370 C84 340 164 350 246 322 C318 297 372 270 430 286 C492 303 522 334 590 330 C658 326 700 300 766 310 C814 317 858 340 900 332 L900 600 L0 600 Z" fill="url(#hill)"/>
+
+  <path d="M0 436 C110 408 200 420 292 398 C372 379 426 354 492 366 C556 378 592 404 660 400 C730 396 776 372 840 380 C864 383 882 390 900 388 L900 600 L0 600 Z" fill="#6f6d57" opacity="0.16"/>
+
+  <path d="M0 470 C140 454 260 462 380 450 C520 436 660 448 900 424 L900 600 L0 600 Z" fill="url(#water)"/>
+
+  <g stroke="#aaa58f" fill="none" opacity="0.42">
+    <path d="M380 492 C480 486 560 490 640 484" stroke-width="1.2"/>
+    <path d="M300 516 C420 508 520 514 620 506" stroke-width="1"/>
+    <path d="M440 540 C540 534 640 538 740 530" stroke-width="1"/>
+    <path d="M560 470 C610 466 670 468 720 464" stroke-width="0.8"/>
+  </g>
+
+  <g stroke="#4f4c3f" fill="none" stroke-linecap="round" opacity="0.8">
+    <path d="M0 510 C40 496 72 502 96 484 C120 466 146 470 172 458" stroke-width="1.8"/>
+    <path d="M30 504 C24 478 26 456 34 434" stroke-width="1.4"/>
+    <path d="M62 496 C58 468 62 446 70 424" stroke-width="1.3"/>
+    <path d="M94 486 C92 460 98 438 106 418" stroke-width="1.2"/>
+    <path d="M126 472 C126 448 132 428 140 410" stroke-width="1.1"/>
+    <path d="M154 462 C156 442 162 426 170 412" stroke-width="1"/>
+    <path d="M42 440 C34 428 20 422 8 422" stroke-width="1"/>
+    <path d="M80 426 C74 414 62 408 50 406" stroke-width="1"/>
+    <path d="M112 420 C108 408 98 400 86 398" stroke-width="1"/>
+    <path d="M144 412 C142 402 134 394 124 390" stroke-width="1"/>
+  </g>
+
+  <g fill="#4f4c3f" opacity="0.65">
+    <path d="M22 444 C12 436 4 436 0 438 C6 444 14 448 20 450 Z"/>
+    <path d="M70 430 C60 422 50 422 44 424 C52 430 60 434 68 436 Z"/>
+    <path d="M104 422 C96 414 88 412 82 414 C88 420 96 424 102 426 Z"/>
+    <path d="M136 414 C128 408 120 406 114 408 C120 414 128 416 134 418 Z"/>
+  </g>
+
+  <g fill="none" stroke="#4b493e" stroke-width="1.7" stroke-linecap="round" opacity="0.75">
+    <path d="M564 140 q10 -12 22 0 q12 -12 24 0"/>
+    <path d="M618 116 q8 -10 18 0 q10 -10 20 0"/>
+    <path d="M670 150 q7 -9 16 0 q9 -9 18 0"/>
+    <path d="M712 110 q6 -8 14 0 q8 -8 16 0"/>
+    <path d="M748 138 q5 -7 12 0 q7 -7 14 0" opacity="0.7"/>
+  </g>
+
+  <g fill="#c9a06f" opacity="0.65">
+    <path d="M190 150 C210 136 238 140 248 156 C230 164 204 164 190 150 Z"/>
+    <path d="M260 192 C278 180 302 184 310 198 C294 204 272 204 260 192 Z"/>
+    <path d="M420 116 C436 106 458 110 464 122 C450 128 432 126 420 116 Z"/>
+    <path d="M120 220 C134 210 154 214 160 226 C146 232 130 230 120 220 Z"/>
+  </g>
+
+  <g fill="#8f4a34" opacity="0.5">
+    <ellipse cx="252" cy="184" rx="5" ry="3" transform="rotate(-24 252 184)"/>
+    <ellipse cx="482" cy="160" rx="4" ry="2.4" transform="rotate(18 482 160)"/>
+    <ellipse cx="330" cy="250" rx="4.5" ry="2.6" transform="rotate(-12 330 250)"/>
+  </g>
+
+  <rect width="900" height="600" filter="url(#grain)" opacity="0.15" style="mix-blend-mode:multiply"/>
+
+  <g transform="translate(812 80) rotate(-2.5)">
+    <rect x="0" y="0" width="42" height="42" fill="none" stroke="#9c3b2e" stroke-width="1.6"/>
+    <rect x="4.5" y="4.5" width="33" height="33" fill="none" stroke="#9c3b2e" stroke-width="1"/>
+    <text x="21" y="29" font-family="KaiTi, STKaiti, serif" font-size="22" fill="#9c3b2e" text-anchor="middle">秋</text>
+  </g>
+</svg>
