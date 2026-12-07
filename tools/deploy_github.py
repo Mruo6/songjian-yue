@@ -137,6 +137,22 @@ def upload(owner: str, repo: str, files: list[Path], message: str) -> str:
     return commit["sha"]
 
 
+def ensure_initialized(owner: str, repo: str) -> None:
+    """The Git Data API cannot create blobs in a completely empty repository."""
+    status, contents = api("GET", f"/repos/{owner}/{repo}/contents/", allow=(404,))
+    if status == 404 or not contents:
+        print("→ 初始化空仓库（首次提交）")
+        api(
+            "PUT",
+            f"/repos/{owner}/{repo}/contents/README.md",
+            {
+                "message": "chore: initialize repository",
+                "content": base64.b64encode("# 松间月\n\n古风个人博客。\n".encode("utf-8")).decode("ascii"),
+                "branch": "main",
+            },
+        )
+
+
 def enable_pages(owner: str, repo: str) -> str:
     body = {"source": {"branch": "main", "path": "/"}}
     status, _ = api("POST", f"/repos/{owner}/{repo}/pages", body, allow=(409, 422))
@@ -215,6 +231,7 @@ def main() -> None:
     if not args.skip_build:
         build_site(site_url.rstrip("/"), repo_url)
 
+    ensure_initialized(owner, repo)
     files = collect_files()
     upload(owner, repo, files, "site: publish 松间月")
     pages_url = enable_pages(owner, repo)

@@ -6,13 +6,15 @@
 
 ![松间月分享封面](assets/img/og-cover.png)
 
-## 在线预览
+## 在线访问
 
-当前已发布到一个无需登录的公开地址（30 天临时预览）：
+**GitHub Pages：<https://mruo6.github.io/songjian-yue/>**
 
-**<https://w9lfblyr85.brewpage.app/>**
+仓库：<https://github.com/Mruo6/songjian-yue>
 
-> 到期时间：2027-01-06。长期地址请发布到你自己的 GitHub Pages（见下文）。
+另有一个无需登录的临时备份地址（30 天）：
+
+**<https://w9lfblyr85.brewpage.app/>**（到期 2027-01-06）
 
 ## 预览
 
@@ -71,63 +73,34 @@ python tools/build.py
 
 ## 发布到 GitHub Pages
 
-> **重要**：GitHub 设备授权得到的 `ghu_` token 可能只有只读权限，无法写入仓库。请创建一个
-> **Personal Access Token（classic，勾选 `repo`）**，或 fine-grained token（Contents: Read and write、
-> Pages: Read and write、Metadata: Read）。
+站点已发布在 `Mruo6/songjian-yue`，Pages 来源为 `main` 分支根目录。
 
-### 方式一：发布到已有 Pages 仓库的子目录（推荐，不覆盖旧站）
+> 更新时必须使用可写 token：**Personal Access Token（classic，勾选 `repo`）**，或 fine-grained token
+> （Contents: Read and write、Pages: Read and write、Metadata: Read）。GitHub Copilot 设备授权得到的
+> `ghu_` token 只有只读权限，不能写入仓库。
 
-你的账号已有一个 `Mruo6/Mruo6.github.io` 仓库，原站点在根目录。下面的命令会把新博客发布到
-`/gufeng/`，**原有站点保持不变**：
-
-```powershell
-$env:GITHUB_TOKEN = "ghp_你的token"
-python tools/deploy_subpath.py --repo Mruo6/Mruo6.github.io --prefix gufeng
-```
-
-发布后地址：
-
-```text
-https://mruo6.github.io/gufeng/
-```
-
-脚本会自动用最终地址重新生成 canonical / OG / RSS / sitemap，然后只把 `gufeng/` 目录写入 `main`
-分支，不碰根目录的旧文件。
-
-### 方式二：新建独立仓库
-
-先在 GitHub 创建 Personal Access Token：
-
-1. 打开 <https://github.com/settings/tokens>；
-2. 选择 **Generate new token (classic)**；
-3. 勾选 `repo`（如果只发布静态站，`repo` 即可）；
-4. 复制 token。
-
-然后在本项目根目录执行：
+### 更新当前站点
 
 ```powershell
 $env:GITHUB_TOKEN = "ghp_你的token"
 python tools/deploy_github.py --repo songjian-yue
 ```
 
-脚本会自动：
+脚本会自动用最终 Pages 地址重新生成站点（canonical、OG、RSS、sitemap），通过 Git Data API 上传，
+并等待 Pages 构建完成。
 
-- 读取你的 GitHub 账号；
-- 创建公开仓库 `songjian-yue`（若已存在则复用）；
-- 用最终 Pages 地址重新生成站点（canonical、OG、RSS、sitemap）；
-- 通过 Git Data API 上传全部文件；
-- 启用 GitHub Pages（`main` 分支根目录）；
-- 等待首次构建完成并输出网址。
+### 可选：发布到已有 Pages 仓库的子目录
 
-发布后的地址形如：
+如果不想新建仓库，也可以把新博客放到 `Mruo6/Mruo6.github.io` 的 `/gufeng/`，原站点保持不变：
 
-```text
-https://你的用户名.github.io/songjian-yue/
+```powershell
+$env:GITHUB_TOKEN = "ghp_你的token"
+python tools/deploy_subpath.py --repo Mruo6/Mruo6.github.io --prefix gufeng
 ```
 
-> 首次构建通常需要 1–3 分钟。若页面 404，请到仓库 **Settings → Pages** 查看构建状态。
+发布后地址：`https://mruo6.github.io/gufeng/`。脚本只写入 `gufeng/` 目录，不碰根目录的旧文件。
 
-### 方式三：手动
+### 手动发布
 
 1. 新建一个公开仓库，例如 `songjian-yue`；
 2. 把本目录全部文件推到 `main` 分支；
